@@ -45,7 +45,7 @@ Since the word “annotations” may refer to the individual components as well 
 
 **Details** components are numbered notes in the margins around a design that always correspond to numbers used by Pin or Lasso Stamps. The content of these stamps can include interface behavior, code semantics, ARIA, and so on.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/c4ec31fe-2d00-4d93-a3c3-83a3726dcccb" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/2634d0ff-2add-4d72-a063-1876cbb3a29e" alt="" width="640">
 
 **Stamps with notes** are variants that help with complex use cases. Heading, focus order, and reading order use numbers differently than the other stamps (to communicate a heading level or linear progression). This format preserves that meaning while allowing a Detail component to be associated with it.
 
@@ -69,7 +69,7 @@ When a design requires more accessibility information than what’s included on 
 
 Where possible, try to place stamps outside the frame, with the “pin” or “lasso” outline referencing the appropriate design element. With closer proximity to any associated Detail components in the margins, developers can read the annotations quickly without missing any.
 
-<img src="" alt="https://github.com/cvs-health/annotations/assets/82847291/336a3985-0b29-4f59-a65e-c42d22b621d2" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/336a3985-0b29-4f59-a65e-c42d22b621d2" alt="" width="640">
 
 ## Tips and techniques
 
@@ -79,7 +79,7 @@ The best annotation kit is as only as useful as our annotations are legible. Her
 
 Large features and full pages may contain hundreds of elements to annotate. One strategy to help keep things legible is to clone the page/frame and place only one or two types of annotation on each.
 
-<img src="" alt="https://github.com/cvs-health/annotations/assets/82847291/a7e04e18-5ba2-4ed5-b152-6f98cd9f165d" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/a7e04e18-5ba2-4ed5-b152-6f98cd9f165d" alt="" width="640">
 
 There are many navigation and search landmarks in this example, but they can be discerned. If you were to add stamps for every button, link, heading, input, image in this frame, as well as focus order, it would become visually overwhelming and unhelpful.
 
