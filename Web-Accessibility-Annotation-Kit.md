@@ -1,4 +1,4 @@
-![Cover image of the CVS Health Web Accessibility Annotation Kit](https://github.com/cvs-health/annotations/assets/82847291/006dfcbe-675f-4f5a-b570-e710feaf451b)
+![Cover image of the CVS Health Web Accessibility Annotation Kit](https://github.com/cvs-health/annotations/assets/82847291/91e6a160-acb0-40ba-8e48-6512254d77b6)
 
 **Accessibility annotations help capture design intent that cannot be conveyed through visual design alone.** This tool can help prevent many accessibility issues before your designs are built. After nearly two years testing and refining this annotation kit, 65 design teams across CVS Health have used it to make 150,000+ annotations within 1,100+ design files. 
 
@@ -30,18 +30,18 @@ Included in this kit are components for the following types of accessibility ann
 ### Anatomy
 Each type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/d2377510-d9aa-4677-a20f-99ecd5dccaf6" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/7a022acc-0452-4f43-a6fc-bbbcf50e51d4" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
 
 ### Stamp formats
 Since the word “annotations” may refer to the individual components as well as the documentation itself, we use the word “stamp” to refer to the different types of components.
 
 **Pin Stamps** point to parts of a design that are above, below, left, right, or center (no pin). This orientation can be set using the “Stamp position” component property.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/fa5cdfc3-ab0d-4d57-afb3-7e319700f3b2" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/2b265123-b5a9-4d39-9274-b7c7ee47e1c2" alt="" width="640">
 
 **Lasso Stamps** highlight an area of the design. This is useful for outlining landmarks or components such as linked cards. Like Pin Stamps, labels position can be changed to reduce risk of overlapping other stamps or important parts of a design.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/4fab8a56-e775-4224-953c-39c63ad1fced" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/e70b5de1-77e0-46fc-896e-3664c45d1dbc" alt="" width="640">
 
 **Details** components are numbered notes in the margins around a design that always correspond to numbers used by Pin or Lasso Stamps. The content of these stamps can include interface behavior, code semantics, ARIA, and so on.
 
@@ -49,7 +49,7 @@ Since the word “annotations” may refer to the individual components as well 
 
 **Stamps with notes** are variants that help with complex use cases. Heading, focus order, and reading order use numbers differently than the other stamps (to communicate a heading level or linear progression). This format preserves that meaning while allowing a Detail component to be associated with it.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/70f8a425-c7ed-4604-a1ed-3c0779ae8360" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/bcd93679-94a8-45fe-8935-1a4cb50172ad" alt="" width="640">
 
 ## How to use the kit
 This kit can be used many different ways. These are the ways we have found to be most helpful and intuitive both to create annotations and to consume them.
@@ -58,18 +58,18 @@ This kit can be used many different ways. These are the ways we have found to be
 
 When a design elements just need a simple identifier, use a Pin or Lasso Stamp to label the element with what it should be. For example, a heading, link, button, or decorative image.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/0363547f-073a-42fc-b7c9-29fb72ca56fa" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/e469f3bc-1ddb-4917-b601-06a389aba899" alt="" width="640">
 
 ### Adding details
 When a design requires more accessibility information than what’s included on the stamp label (e.g. landmarks, inputs, or informative images), activate the number property for the Pin or Lasso stamp and place a Detail component with a matching number in the margins next to the design.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/453176af-c2be-4cc1-8761-002e0424ed0d" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/8e594540-b63b-4b9b-a442-1af4a9f09aff" alt="" width="640">
 
 ### Keeping things legible
 
 Where possible, try to place stamps outside the frame, with the “pin” or “lasso” outline referencing the appropriate design element. With closer proximity to any associated Detail components in the margins, developers can read the annotations quickly without missing any.
 
-<img src="" alt="https://github.com/cvs-health/annotations/assets/82847291/c51a5b76-0dd3-43aa-9ebf-29adfcb98769" width="640">
+<img src="" alt="https://github.com/cvs-health/annotations/assets/82847291/336a3985-0b29-4f59-a65e-c42d22b621d2" width="640">
 
 ## Tips and techniques
 
@@ -79,7 +79,7 @@ The best annotation kit is as only as useful as our annotations are legible. Her
 
 Large features and full pages may contain hundreds of elements to annotate. One strategy to help keep things legible is to clone the page/frame and place only one or two types of annotation on each.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/3079fd2a-1b79-4ab1-ad1e-f01f5068c5d4" alt="" width="640">
+<img src="" alt="https://github.com/cvs-health/annotations/assets/82847291/a7e04e18-5ba2-4ed5-b152-6f98cd9f165d" width="640">
 
 There are many navigation and search landmarks in this example, but they can be discerned. If you were to add stamps for every button, link, heading, input, image in this frame, as well as focus order, it would become visually overwhelming and unhelpful.
 
@@ -87,7 +87,7 @@ There are many navigation and search landmarks in this example, but they can be 
 
 Interface complexity isn’t often distributed equally. When annotating parts of a design that are more complex, there may be excessive overlap between stamps, stamps nested within one another, and more Detail components in the margins than the margins have space for. This can be alleviated by annotating complex patterns in their own frame.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/8376e6e5-8475-4110-becb-5b5b21266668" alt="" width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/215793e7-beaf-47b6-a708-3ec2ddb727f9" alt="" width="640">
 
 ### Annotating only what’s needed
 
@@ -113,7 +113,7 @@ All text styles, color styles, and variables have an underscore prefix (e.g. “
 
 All the colors and text styles used in this kit are stored locally. You can access local styles for Text, Color, and the drop shadow Effect used for annotation stamps in the right sidebar when nothing is selected, or from the style picker. 
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/0b28ea20-25d9-407e-9293-f8850d34f9b9" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/cdb6bff6-cfff-4805-86a5-b49ea621e3d9" alt width="640">
 
 After updating Text, Color, or Effect styles, your changes should be immediately reflected anywhere this kit is used. 
 
@@ -127,7 +127,7 @@ Unique vector icons are used for each type of annotation and are stored as compo
 
 Any updates will be immediately reflected anywhere this kit is used.  
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/eea0becd-6a83-4231-b6b7-fab51424fd7f" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/4bf761f1-636b-41d5-adc5-b84cf31fca93" alt width="640">
 
 ### Updating components safely
 
@@ -138,7 +138,7 @@ In other words, when you update a core Stamp or Detail component and publish tho
 
 To help prevent this, we’ve created a Visual Regression Testing (VRT) tool for every component in the kit.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/4f742c31-98d7-424f-bdda-69d7c7bba66c" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/82847291/7b90f6e8-99b3-4888-920d-99d4420355bb" alt width="640">
 
 #### How to use Visual Regression Testing (VRT)
 When making changes to a component, it is highly recommended you use [Figma branching](https://www.figma.com/best-practices/branching-in-figma/). This gives you the ability to compare changes between the main file and the branch. 
@@ -153,8 +153,7 @@ The VRTs provide an opportunity for a human review to check that the update will
 
 When comparing changes during a branch review, if these overrides have been unexpectedly changed between the Before view and Latest view, your changes may break existing annotations in other files.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/057e7827-759f-450d-82f2-4e5aceff8b0e" alt width="640">
-
+<img src="https://github.com/cvs-health/annotations/assets/82847291/d22f9a1f-1f84-43ab-aaaf-2ec105262d5d" alt width="640">
 
 ## Changelog
 ### Version 2.8.0 - Public release (11/10/2023)
