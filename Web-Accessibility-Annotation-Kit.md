@@ -10,8 +10,6 @@ However, like any tool, it can also create more issues when used improperly. Itâ
 * [Figma Community: Web Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS HealthÂ® Inclusive Design
 
 ## Resources
-* [Release announcement: A new Web Accessibility Annotation Kit from CVS Health](https://medium.com/cvs-health-tech-blog/announcing-a-new-web-accessibility-annotation-kit-from-inclusive-design-4b3a455255e1)
-* [Behind the scenes of creating a new Web Accessibility Annotation Kit](https://medium.com/cvs-health-tech-blog/behind-the-scenes-of-creating-a-new-web-accessibility-annotation-kit-1834815544d3)
 * [Follow CVS Health on the Figma Community](https://www.figma.com/@cvshealth)
 
 ## What's in the kit
