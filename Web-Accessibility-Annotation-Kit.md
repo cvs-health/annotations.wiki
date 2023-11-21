@@ -57,11 +57,13 @@ This kit can be used many different ways. These are the ways we have found to be
 When a design elements just need a simple identifier, use a Pin or Lasso Stamp to label the element with what it should be. For example, a heading, link, button, or decorative image.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/e469f3bc-1ddb-4917-b601-06a389aba899" alt="" width="640">
+_Screenshot from Wikipedia.org and shared under a CC BY-SA 4.0 license._
 
 ### Adding details
 When a design requires more accessibility information than what’s included on the stamp label (e.g. landmarks, inputs, or informative images), activate the number property for the Pin or Lasso stamp and place a Detail component with a matching number in the margins next to the design.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/8e594540-b63b-4b9b-a442-1af4a9f09aff" alt="" width="640">
+_Screenshot from Wikipedia.org and shared under a CC BY-SA 4.0 license._
 
 ### Keeping things legible
 
@@ -78,6 +80,7 @@ The best annotation kit is as only as useful as our annotations are legible. Her
 Large features and full pages may contain hundreds of elements to annotate. One strategy to help keep things legible is to clone the page/frame and place only one or two types of annotation on each.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/a7e04e18-5ba2-4ed5-b152-6f98cd9f165d" alt="" width="640">
+_Screenshot from Wikipedia.org and shared under a CC BY-SA 4.0 license._
 
 There are many navigation and search landmarks in this example, but they can be discerned. If you were to add stamps for every button, link, heading, input, image in this frame, as well as focus order, it would become visually overwhelming and unhelpful.
 
