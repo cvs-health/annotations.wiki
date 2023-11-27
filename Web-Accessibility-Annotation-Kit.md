@@ -160,8 +160,7 @@ When comparing changes during a branch review, if these overrides have been unex
 <img src="https://github.com/cvs-health/annotations/assets/82847291/d22f9a1f-1f84-43ab-aaaf-2ec105262d5d" alt width="640">
 
 ## Changelog
-### Version 2.8.0 - Public release (11/XX/2023)
-* Public release
+[View release notes](https://github.com/cvs-health/annotations/wiki/Changelog#web-kit-release-notes)
 
 
 ## Roadmap
@@ -173,3 +172,6 @@ This kit is brought to you by the CVS Health® Inclusive Design team.
 * [Jan Maarten](https://linkedin.com/in/jmaarten), Sr. Accessibility Designer
 * [Daniel Henderson-Ede](https://linkedin.com/in/danhendersonede), Sr. Accessibility Designer
 * [Kevin Oliveira](https://linkedin.com/in/kevin-s-oliveira), Sr. Accessibility Designer
+
+***
+[Go back to top of page](#start-of-content)
