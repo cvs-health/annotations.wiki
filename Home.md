@@ -2,17 +2,17 @@
 
 Accessibility annotations help capture design intent that cannot be conveyed through visual design alone. This can help prevent many accessibility issues earlier and create more usable digital experiences.
 
-The CVS Health® Inclusive Design team has created new Figma annotation kits for multiple platforms. In the future, we intend to add some learning materials for those who are new to accessibility.
+The CVS Health® Inclusive Design team has created new Figma annotation kits for multiple platforms. We use this GitHub repository as a home for kit documentation and discussion. In the future, we intend to add some learning materials for those who are new to accessibility.
 
 ## Wiki
-* [Web Accessibility Annotation Kit](./Web-Accessibility-Annotation-Kit)
-* [iOS Accessibility Annotation Kit](./iOS-Accessibility-Annotation-Kit)
+* [Web Accessibility Annotation Kit documentation](./Web-Accessibility-Annotation-Kit)
+* [iOS Accessibility Annotation Kit documentation](./iOS-Accessibility-Annotation-Kit)
 
 ## Changelog
-- [Web Kit Release Notes](../../wiki/Changelog#web-kit-release-notes)
+* [Web Kit Release Notes](../../wiki/Changelog#web-kit-release-notes)
 
 ## Support
-You may submit any [issues](../../issues) to this repository. We welcome [discussions](../../discussions) and [feature requests](../../discussions/categories/ideas) as well. Please note that as these are open source tools, we’re unable to provide direct support.
+As these are open source tools, we’re unable to provide direct support. You may submit any [issues](../../issues) to this repository. Please note any existing issues to avoid redundancy. We have a [roadmap](../../discussions/2) for future updates, and we welcome [discussions](../../discussions) and [feature requests](../../discussions/categories/ideas) as well. 
 
 ## Download the kits
 Our open-source annotation kits are available on the Figma Community.
