@@ -160,11 +160,11 @@ When comparing changes during a branch review, if these overrides have been unex
 <img src="https://github.com/cvs-health/annotations/assets/82847291/d22f9a1f-1f84-43ab-aaaf-2ec105262d5d" alt width="640">
 
 ## Changelog
-[View release notes](https://github.com/cvs-health/annotations/wiki/Changelog#web-kit-release-notes)
+* [View release notes](https://github.com/cvs-health/annotations/wiki/Changelog#web-kit-release-notes)
 
 
 ## Roadmap
-[View Web kit roadmap](https://github.com/cvs-health/annotations/discussions/2)
+* [View Web kit roadmap](https://github.com/cvs-health/annotations/discussions/2)
 
 
 ## Credits
