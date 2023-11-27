@@ -6,7 +6,7 @@ However, like any tool, it can also create more issues when used improperly. It�
 
 **Important Note:** This kit is made specifically for **web** experiences. It can create issues when used on designs for mobile platforms. We have developed a separate annotation kit for iOS which will be published _soon_.
 
-## Download
+## Download the kit
 * [Figma Community: Web Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design
 
 ## Resources
@@ -25,7 +25,7 @@ Included in this kit are components for the following types of accessibility ann
 * **Note** - Any details that don’t fit into the other annotation categories.
 * **Utilities** - Several references to aid in the developer experience.
 
-### Anatomy
+<h3>Anatomy</h3>
 Each type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/7a022acc-0452-4f43-a6fc-bbbcf50e51d4" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
