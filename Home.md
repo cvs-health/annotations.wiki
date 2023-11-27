@@ -4,12 +4,19 @@ Accessibility annotations help capture design intent that cannot be conveyed thr
 
 The CVS Health® Inclusive Design team has created new Figma annotation kits for multiple platforms. In the future, we intend to add some learning materials for those who are new to accessibility.
 
-## Wiki Contents
+## Wiki
 * [Web Accessibility Annotation Kit](./Web-Accessibility-Annotation-Kit)
 * [iOS Accessibility Annotation Kit](./iOS-Accessibility-Annotation-Kit)
 
+## Changelog
+- [Web Kit Release Notes](../../wiki/Changelog#web-kit-release-notes)
+
 ## Support
 You may submit [issues](https://github.com/cvs-health/annotations/issues) and [discussions](https://github.com/cvs-health/annotations/discussions) to this repository, but as these are open source tools, we’re unable to provide direct support.
+
+## Download the kits
+Our open-source annotation kits are available on the Figma Community.
+- [Download the Web Accessibility Annotation Kit](#) _(Link pending)_
 
 ## Resources
 - [Follow CVS Health on the Figma community](https://www.figma.com/@cvshealth)
