@@ -16,9 +16,13 @@ As these are open source tools, we’re unable to provide direct support. You ma
 
 We have a [roadmap](../../annotations/discussions/2) for future updates, and we welcome [discussions](../../annotations/discussions) and [feature requests](../../annotations/discussions/categories/ideas) as well. 
 
+
 ## Download the kits
 Our open-source annotation kits are available on the Figma Community.
-- [Download the Web Accessibility Annotation Kit](#) _(Link pending)_
+- [Download the Web Accessibility Annotation Kit](https://www.figma.com/community/file/1311421011482282592/web-accessibility-annotation-kit)
+
 
 ## Resources
+- [Medium: Announcing a new Web Accessibility Annotation Kit](https://medium.com/cvs-health-tech-blog/announcing-a-new-web-accessibility-annotation-kit-from-inclusive-design-607bc23ba419?source=friends_link&sk=58ff2afc99074182f37e445d4b59cf6a)
+- [Medium: Behind the scenes of creating a new Web Accessibility Annotation Kit](https://medium.com/cvs-health-tech-blog/behind-the-scenes-of-creating-a-new-web-accessibility-annotation-kit-1834815544d3?source=friends_link&sk=18440291b6812c5516e54df8d4bd70fd)
 - [Follow CVS Health on the Figma community](https://www.figma.com/@cvshealth)
