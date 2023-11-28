@@ -12,7 +12,7 @@ The CVS Health® Inclusive Design team has created new Figma annotation kits for
 * [Web Kit release notes](../../annotations/wiki/Changelog#web-kit-release-notes)
 
 ## Support
-As these are open source tools, we’re unable to provide direct support. You may submit any [issues](../../annotations/issues) to this repository. 
+As these are open-source tools, we’re unable to provide direct support. You may submit any [issues](../../annotations/issues) to this repository. 
 
 We have a [roadmap](../../annotations/discussions/2) for future updates, and we welcome [discussions](../../annotations/discussions) and [feature requests](../../annotations/discussions/categories/ideas) as well. 
 
