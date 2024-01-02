@@ -16,7 +16,8 @@ Important Note: This kit is made specifically for iOS experiences, and it is not
 Since the word “annotations” may refer to the individual components as well as the documentation itself, we use the word “stamp” to refer to the different types of components.
 
 **Pin Stamps** point to parts of a design that are above, below, left, or right. This can be set using the “Stamp position” component property.
-![Pin Stamp positions](https://github.com/cvs-health/annotations/assets/82847291/ed52b987-d3f7-41c4-96e1-7b6624a49df5)
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/ed52b987-d3f7-41c4-96e1-7b6624a49df5" alt="Pin stamp positions" width="640">
 
 ***
 
@@ -122,3 +123,32 @@ Only attach Details to a Voiceover Group Stamp. They should never be related to 
 Any other types of annotations can be added using our freeform Note Stamp and Details. For example, using them to clarify where focus should land when closing a sheet.
 ![Screenshots from the Apple Pay® app. On the left, a button to close an “Add to Wallet” sheet has a Note annotation specifying that the sheet should close when the control is activated. On the right is a view of the Wallet home screen that users would return to once the “Add to Wallet” sheet is closed. A Note annotation indicates that focus should return to the “add” control which originally opened the “Add to Wallet” sheet.](https://github.com/cvs-health/annotations/assets/82847291/36a290da-a33c-4a44-bd3d-96ea13ebdb15)
 
+
+
+
+
+
+
+## Changelog
+* [View release notes](https://github.com/cvs-health/annotations/wiki/Changelog#ios-kit-release-notes)
+
+
+## Roadmap
+* [View Web kit roadmap - UPDATE THIS](https://github.com/cvs-health/annotations/discussions/2)
+
+
+## Credits
+This kit is brought to you by the CVS Health® Inclusive Design team.
+* [Kevin Oliveira](https://linkedin.com/in/kevin-s-oliveira), Sr. Accessibility Designer
+* [Daniel Henderson-Ede](https://linkedin.com/in/danhendersonede), Sr. Accessibility Designer
+* [Jan Maarten](https://linkedin.com/in/jmaarten), Sr. Accessibility Designer
+* [Julian Kittelson-Aldred](https://www.linkedin.com/in/julianmka), Sr. Accessibility Designer
+
+Special thanks to [Marc Solomon](https://www.linkedin.com/in/marcssolomon) and [Chris McMeeking](https://www.linkedin.com/li/ciaiguy) for their invaluable feedback.
+
+***
+
+_Apple Pay®, Apple Fitness®, and Apple TV® are trademarks of Apple Inc. The iOS Accessibility Annotation Kit is an independent publication and has not been authorized, endorsed, or sponsored by Apple Inc._
+
+***
+[Go back to top of page](#start-of-content)
