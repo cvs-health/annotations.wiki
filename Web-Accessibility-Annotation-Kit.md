@@ -7,7 +7,7 @@ However, like any tool, it can also create more issues when used improperly. It�
 **Important Note:** This kit is made specifically for **web** experiences. It can create issues when used on designs for mobile platforms. We have developed a separate annotation kit for iOS which will be published _soon_.
 
 ## Download the kit
-* [Figma Community: Web Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design - UPDATE THIS
+* [Figma Community: Web Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design
 
 ## Resources
 * [Medium: Announcing a new Web Accessibility Annotation Kit](https://medium.com/cvs-health-tech-blog/announcing-a-new-web-accessibility-annotation-kit-from-inclusive-design-607bc23ba419?source=friends_link&sk=58ff2afc99074182f37e445d4b59cf6a)
