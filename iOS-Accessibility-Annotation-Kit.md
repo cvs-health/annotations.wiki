@@ -24,6 +24,7 @@ Since the word “annotations” may refer to the individual components as well 
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/41e8f48f-f8bd-430d-83b7-5fb04cd6e12f" alt="Lasso stamps" width="640">
 
+ 
 **Details components** are numbered annotations in the margins around a design that always correspond to numbers used by Pin or Lasso Stamps. The Details components can include traits, labels, values, hints, actions, and more. Not all components (for example, a single line of text) need annotation details.
 
 Only use the Number property to attach Details to a Voiceover Group Stamp, or a Note. They should never be related to a Structure annotations (Button, Heading, or Title)
@@ -31,16 +32,18 @@ Only use the Number property to attach Details to a Voiceover Group Stamp, or a 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/e414ffd3-313f-416f-b293-59b0daa51b1d" alt="Details components" width="640">
 
 ### Anatomy
+
 Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
 ### Types of annotations
+
 Included in this kit are annotation components for the following:
 
-* Button -  Major actions and features. 
-* Heading -  Help users navigate past sections of related content. 
-* Title -  Describes purpose of current view.
-* VoiceOver Group -  Identify VoiceOver Group targets and number them.
-* Note -  For any details that don’t fit into the other annotation categories.
+* **Button** -  Major actions and features. 
+* **Heading** -  Help users navigate past sections of related content. 
+* **Title** -  Describes purpose of current view.
+* **VoiceOver Group** -  Identify VoiceOver Group targets and number them.
+* **Note** -  For any details that don’t fit into the other annotation categories.
 
 
 
@@ -132,7 +135,45 @@ Any other types of annotations can be added using our freeform Note Stamp and De
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/36a290da-a33c-4a44-bd3d-96ea13ebdb15" alt='Screenshots from the Apple Pay app. On the left, a button to close an “Add to Wallet” sheet has a Note annotation specifying that the sheet should close when the control is activated. On the right is a view of the Wallet home screen that users would return to once the “Add to Wallet” sheet is closed. A Note annotation indicates that focus should return to the “add” control which originally opened the “Add to Wallet” sheet.' width="640">
 
+## Adding Interactive details
 
+###Label
+
+A succinct string of text that identifies the element.
+
+**How an Interactive [Label](https://developer.apple.com/documentation/swiftui/view/accessibilitylabel(_:)-1d7jv) impacts assistive technology users:**
+* Voice Control users **operate** a control by speaking "Tap" followed by its Label.
+* VoiceOver users **perceive** a control’s Label as an announcement when they focus on the interactive element/group.
+
+**Best practices:**
+* Label should match the visible label
+* Label should not change
+* Use Value for dynamic content
+
+###Value
+
+A string that contains the current value of the element.
+
+**How an Interactive [Value](https://developer.apple.com/documentation/swiftui/view/accessibilitylabel(_:)-1d7jv) impacts assistive technology users:**
+* Voice Control users **do not perceive** an interactive element’s Value. However, they will likely visually perceive the content within the control.
+* VoiceOver users **perceive** a control’s visually related info, state, or other dynamic content. This is communicated when they focus on the interactive element/group.
+
+**Best practices:**
+* Should be directly tied to visible content
+* Use simple and expected values to convey state
+
+### Hint
+
+A succinct string that describes the result of the element’s action.
+
+**How [Hint](https://developer.apple.com/documentation/swiftui/view/accessibilitylabel(_:)-1d7jv) impacts assistive technology users:**
+* Voice Control users **do not perceive** an interactive element’s Hint.
+* VoiceOver users **perceive** a control’s usage tips and other contextual info with Hint when they focus on the interactive element/group.
+
+**Best practices:**
+* Should not contain roles like “button” or “heading”
+* Avoid modifying stock component’s built-in hints
+* Consider the user need when creating hints for custom components
 
 
 
