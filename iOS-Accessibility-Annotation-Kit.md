@@ -48,6 +48,9 @@ Only use the Number property to attach Details to a Voiceover Group Stamp, or a 
 
 Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
+<img src="https://github.com/cvs-health/annotations/assets/82847291/c539ea9d-a39e-45c6-b27b-9b1e837bc9d5" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
+
+
 
 ## “Interactives” and “Informatives”
 In this kit, we have split all iOS elements up into two main categories:
@@ -177,7 +180,24 @@ A succinct string that describes the result of the element’s action.
 * Avoid modifying stock component’s built-in hints
 * Consider the user need when creating hints for custom components
 
+<img src="https://github.com/cvs-health/annotations/assets/82847291/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness® app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
 
+### Trait
+
+Traits convey the function or type of element to assistive technologies, which then decide how to present the element to users.
+
+**How Trait impacts assistive technology users:**
+
+* Voice Control users **operate** a control based on its Trait. For example, if the trait is “button” the control would be operated by speaking the word “tap” followed by the control’s Label. Or, if the trait is “adjustable” it can be operated by speaking the word “increment” followed by the Label
+* VoiceOver users **perceive** and **operate** the control based on  its Trait. For example, if the trait is “button” the control would be operated by double-tapping the control when focused. Or, if the trait is “adjustable” it can be incremented by swiping up.
+
+**Best practices:**
+* The Trait should represent the visual design and behaviors of a control, and vice versa.
+* Details components already provide a Trait based on its template. Aim to use these, over something custom.
+* Not all components need a Trait. Some Details components have intentionally left it out, such as Tappable. 
+* Hints can also provide role information.
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/4df9d516-1c6c-4e69-b178-1aff5e55c484" alt='Screenshot from the iOS Settings app. It uses a custom button, a list row with a switch, a tappable list item, and a slider to adjust the brightness.' width="640">
 
 
 
