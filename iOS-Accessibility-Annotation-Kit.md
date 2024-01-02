@@ -19,27 +19,24 @@ Since the word “annotations” may refer to the individual components as well 
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/ed52b987-d3f7-41c4-96e1-7b6624a49df5" alt="Pin stamp positions" width="640">
 
-***
 
 **Lasso Stamps** highlight an area of the design. This is useful for outlining groups of objects or interactive areas. Like Pin Stamps, labels position can be changed to reduce risk of overlapping other stamps or important parts of a design.
-![Lasso stamps](https://github.com/cvs-health/annotations/assets/82847291/41e8f48f-f8bd-430d-83b7-5fb04cd6e12f)
 
-***
+<img src="https://github.com/cvs-health/annotations/assets/82847291/41e8f48f-f8bd-430d-83b7-5fb04cd6e12f" alt="Lasso stamps" width="640">
 
 **Details components** are numbered annotations in the margins around a design that always correspond to numbers used by Pin or Lasso Stamps. The Details components can include traits, labels, values, hints, actions, and more. Not all components (for example, a single line of text) need annotation details.
 
 Only use the Number property to attach Details to a Voiceover Group Stamp, or a Note. They should never be related to a Structure annotations (Button, Heading, or Title)
 
-![Detail components](https://github.com/cvs-health/annotations/assets/82847291/e414ffd3-313f-416f-b293-59b0daa51b1d)
+<img src="https://github.com/cvs-health/annotations/assets/82847291/e414ffd3-313f-416f-b293-59b0daa51b1d" alt="Details components" width="640">
 
 ### Anatomy
-Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one
-![Anatomy](https://github.com/cvs-health/annotations/assets/82847291/2996e101-4449-4785-be8a-424b257f7e76)
- another as well as the designs they overlay.
+Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
 ### Types of annotations
 Included in this kit are annotation components for the following:
-![Group 13](https://github.com/cvs-health/annotations/assets/82847291/b6f9f1d5-6760-40c7-ae33-73550ce74f1f)
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/b6f9f1d5-6760-40c7-ae33-73550ce74f1f" alt="" width="640">
 
 ## “Interactives” and “Informatives”
 In this kit, we have split all iOS elements up into two main categories:
@@ -47,7 +44,9 @@ In this kit, we have split all iOS elements up into two main categories:
 * **Informatives** are inert content that has no action.
 
 This is due to the fundamentally different ways that iOS assistive technologies such as Voice Control and VoiceOver convey the details of interactive and informative elements.
-![Screenshot from the home screen of the Apple Fitness® app. The annotations show a high-level difference between the content strategies of Informative vs Interactive annotations. Both Details connect to a VoiceOver Group stamp.](https://github.com/cvs-health/annotations/assets/82847291/9970ed8a-e300-4391-8681-c4c0f08bb276)
+
+https://github.com/cvs-health/annotations/assets/82847291/9970ed8a-e300-4391-8681-c4c0f08bb276
+Screenshot from the home screen of the Apple Fitness® app. The annotations show a high-level difference between the content strategies of Informative vs Interactive annotations. Both Details connect to a VoiceOver Group stamp.
 
 ***
 
