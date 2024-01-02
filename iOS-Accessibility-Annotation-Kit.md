@@ -31,11 +31,59 @@ Only use the Number property to attach Details to a Voiceover Group Stamp, or a 
 
 ![Detail components](https://github.com/cvs-health/annotations/assets/82847291/e414ffd3-313f-416f-b293-59b0daa51b1d)
 
-## Anatomy
+### Anatomy
 Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one
 ![Anatomy](https://github.com/cvs-health/annotations/assets/82847291/2996e101-4449-4785-be8a-424b257f7e76)
  another as well as the designs they overlay.
 
-## Types of annotations
+### Types of annotations
 Included in this kit are annotation components for the following:
 ![Group 13](https://github.com/cvs-health/annotations/assets/82847291/b6f9f1d5-6760-40c7-ae33-73550ce74f1f)
+
+## “Interactives” and “Informatives”
+In this kit, we have split all iOS elements up into two main categories:
+* **Interactives** can be activated and will perform a resulting action.
+* **Informatives** are inert content that has no action.
+
+This is due to the fundamentally different ways that iOS assistive technologies such as Voice Control and VoiceOver convey the details of interactive and informative elements.
+![Screenshot from the home screen of the Apple Fitness® app. The annotations show a high-level difference between the content strategies of Informative vs Interactive annotations. Both Details connect to a VoiceOver Group stamp.](https://github.com/cvs-health/annotations/assets/82847291/9970ed8a-e300-4391-8681-c4c0f08bb276)
+
+***
+
+The following iOS accessibility modifiers are critical for people using assistive technologies to perceive and operate an interface.
+
+* Label A succinct string of text that identifies the element.
+* Value A string that contains the current value of the element.
+* Hint A succinct string that describes the result of the element’s action.
+* Trait Conveys the function or type of element to assistive technologies, which then decide how to present the element to users.
+* Custom Actions Provide multiple actions to a single interactive focus target for people using assistive technologies.
+
+To try reduce the learning curve of annotating iOS views, we created templates for Detail components. These consist of the common use cases in iOS, such as Card and Text Fields. These templates are the general name of the components/pattern. Each template my come with predefined modifiers.
+
+### Interactive templates:
+* Adjustable
+* Button
+* Card
+* Horizontal Scroll
+* Tappable
+* Text Field
+* Other
+
+### Interactive modifiers:
+* Label
+* Value
+* Hint
+* Trait
+* Custom Actions
+
+### Informative templates:
+Image
+Other
+
+### Informative modifiers:
+Label
+Value
+
+More in depth descriptions of these modifiers, see the “Adding Interactive details” and “Adding Informative details” sections.
+
+When there are no templates that fit your use case, use the “Other details” component which provides no defaults.
