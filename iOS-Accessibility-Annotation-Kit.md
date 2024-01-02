@@ -255,7 +255,51 @@ All text styles, color styles, and variables have an underscore prefix (e.g. “
 
 ### Customizing the kit
 
-[temporary placeholder]
+#### Color, Text, and Effect styles
+
+All the colors and text styles used in this kit are stored locally. You can access local styles for Text, Color, and the drop shadow Effect used for annotation stamps in the right sidebar when nothing is selected, or from the style picker. 
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/0b74768a-e633-4336-a94a-5722324d30b2" alt width="640">
+
+After updating Text, Color, or Effect styles, your changes should be immediately reflected anywhere this kit is used. 
+
+Note: It is highly recommended that you ensure any new colors maintain a 4.5:1 [contrast ratio](https://webaim.org/resources/contrastchecker/) to help ensure everyone using the kit and reading annotations can perceive them.
+
+For more help, visit [create color, text, effect and layout grid styles on Figma.com](https://help.figma.com/hc/en-us/articles/360038746534).
+
+#### Stamp type icons
+
+Unique vector icons are used for each type of annotation and are stored as components on this page. These can be changed in the **Internal library components** frame on the far right side of the **`-- Customize this kit --`** page.
+
+Any updates will be immediately reflected anywhere this kit is used.  
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/70d23f02-6b16-4960-934e-6142c4b4790b" alt width="640">
+
+### Updating components safely
+
+#### How to prevent Annotation Data Loss
+If you are publishing this kit as a Figma asset Library, we recommend that any updates you make to the kit components be done carefully. Customizations that are more complex than changing styles or swapping out icons, for example, may affect components in a way that causes data loss.
+
+In other words, when you update a core Stamp or Detail component and publish those changes to the Library itself, it’s possible that any existing annotations which were created using this Kit could lose some of the data you’ve entered. For example, incremented Stamp numbers might be reset, or custom properties in the Detail components might be reset. 
+
+To help prevent this, we’ve created a Visual Regression Testing (VRT) tool for every component in the kit.
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/723fd1a5-cf85-48c5-b19f-7d0d7f5e0ee8" alt width="640">
+
+#### How to use Visual Regression Testing (VRT)
+When making changes to a component, it is highly recommended you use [Figma branching](https://www.figma.com/best-practices/branching-in-figma/). This gives you the ability to compare changes between the main file and the branch. 
+
+The VRTs provide an opportunity for a human review to check that the update will not break an instance already consumed by a team. If the reflection of the VRT is not what you want consumers to receive, you are able to make corrective changes before publishing that update.
+
+**In each VRT:**
+* All number proper* ties in VRTs are set to `333`.
+* All text properties in VRTs are set to `override override...`
+* All boolean properties in VRTs are toggled (not the default value).
+* All Pin, Lasso and Detail components have been resized.
+
+When comparing changes during a branch review, if these overrides have been unexpectedly changed between the Before view and Latest view, your changes may break existing annotations in other files.
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/d22f9a1f-1f84-43ab-aaaf-2ec105262d5d" alt width="640">
 
 ***
 
