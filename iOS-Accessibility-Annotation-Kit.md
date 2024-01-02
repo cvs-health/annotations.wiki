@@ -186,7 +186,7 @@ A succinct string that describes the result of the element’s action.
 
 Traits convey the function or type of element to assistive technologies, which then decide how to present the element to users.
 
-**How Trait impacts assistive technology users:**
+**How [Trait](https://developer.apple.com/documentation/swiftui/accessibilitytraits) impacts assistive technology users:**
 
 * Voice Control users **operate** a control based on its Trait. For example, if the trait is “button” the control would be operated by speaking the word “tap” followed by the control’s Label. Or, if the trait is “adjustable” it can be operated by speaking the word “increment” followed by the Label
 * VoiceOver users **perceive** and **operate** the control based on  its Trait. For example, if the trait is “button” the control would be operated by double-tapping the control when focused. Or, if the trait is “adjustable” it can be incremented by swiping up.
@@ -199,8 +199,63 @@ Traits convey the function or type of element to assistive technologies, which t
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/4df9d516-1c6c-4e69-b178-1aff5e55c484" alt='Screenshot from the iOS Settings app. It uses a custom button, a list row with a switch, a tappable list item, and a slider to adjust the brightness.' width="640">
 
+### Custom Actions
+**How Custom Actions impact assistive technology users:**
+* Voice Control users **perceive** and **operate** the control’s other interactions with Custom Actions.
+* VoiceOver users **perceive** and **operate** the control’s other interactions with Custom Actions. 
 
+**Best practices:**
+* Use when you have multiple interactions/gestures for the same group (indicated by a Voiceover Group Stamp created in Step 2).
+* A Custom Action Label for a visible control within a group should match the control’s visible label.
+* A Custom Action Label for non-visible controls/gestures should be meaningful and concise.
+* Set the default action to something logical.
 
+<img src="https://github.com/cvs-health/annotations/assets/82847291/46d0fc8b-7a33-44a6-9529-8d7082f13b5c" alt='Screenshots from the Apple TV® app. There is a single VoiceOver Group for this control. The available actions form the content menu can still be activated by people using assistive technologies through the use of custom actions.' width="640">
+
+## Adding Informative details
+
+### Label
+
+A succinct string of text that identifies the element.
+
+**How an Informative [Label](https://developer.apple.com/documentation/swiftui/view/accessibilitylabel(_:)-1d7jv) impacts assistive technology users:**
+* Voice Control users **do not use** an Informative’s Label since it’s not interactive. They will likely perceive the label visually instead.
+* VoiceOver users **perceive** all the content in Label as an announcement when they focus on the interactive element/group.
+
+**Best practices:**
+Label should match the visible label
+Label should not change
+Use Value for dynamic content
+
+<img src="https://github.com/cvs-health/annotations/assets/82847291/cf57fb7d-0382-49b4-ba1d-05bfb8bcd730" alt='Screenshot displaying details about the show For All Mankind, from the Apple TV app. A vertical list of information about the show’s release date, rating, and region of origin has been grouped so that each item is announced with VoiceOver together.' width="640">
+
+### Value
+
+A string that contains the current value of the element.
+
+**How an Informative [Value](https://developer.apple.com/documentation/swiftui/view/accessibilityvalue(_:)-2bwuz) impacts assistive technology users:**
+* VoiceOver users **perceive** the Informative element’s details & current state (or other dynamic content) with Value.
+* Voice Control users **do not use** an Informative’s Value since it’s not interactive. They will likely perceive the Value visually instead.
+* Braille users explore dynamic and important details like price in Value.
+
+**Best practices:**
+* Value should be reserved for those important and dynamic details.
+
+## Making the kit your own
+
+This resource was built with organizations in mind. Styles can be easily changed to your preference. We’ve implemented Visual Regression Tests (VRTs) to help ensure that components don’t break and no data is lost when publishing your own library updates.
+
+### Using it as a Figma library
+
+This resource is designed to be [published as a Figma library](https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library) to provide a single set of annotations for your organization or team. You can then use the kit by [managing the libraries in your design files](https://help.figma.com/hc/en-us/articles/360041051154).
+
+If you are not on a paid Figma plan, you can still use the kit by copying and pasting the components locally into your design file.
+
+All text styles, color styles, and variables have an underscore prefix (e.g. “_Button”) so that these are not published to your organization.  
+
+### Customizing the kit
+
+***
 
 ## Changelog
 * [View release notes](https://github.com/cvs-health/annotations/wiki/Changelog#ios-kit-release-notes)
