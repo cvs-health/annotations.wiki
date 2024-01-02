@@ -64,11 +64,11 @@ This is due to the fundamentally different ways that iOS assistive technologies 
 
 The following iOS accessibility modifiers are critical for people using assistive technologies to perceive and operate an interface.
 
-* Label  - A succinct string of text that identifies the element.
-* Value  - A string that contains the current value of the element.
-* Hint  - A succinct string that describes the result of the element’s action.
-* Trait  - Conveys the function or type of element to assistive technologies, which then decide how to present the element to users.
-* Custom Actions  - Provide multiple actions to a single interactive focus target for people using assistive technologies.
+* **Label ** - A succinct string of text that identifies the element.
+* **Value ** - A string that contains the current value of the element.
+* **Hint ** - A succinct string that describes the result of the element’s action.
+* **Trait ** - Conveys the function or type of element to assistive technologies, which then decide how to present the element to users.
+* **Custom Actions ** - Provide multiple actions to a single interactive focus target for people using assistive technologies.
 
 To try reduce the learning curve of annotating iOS views, we created templates for Detail components. These consist of the common use cases in iOS, such as Card and Text Fields. These templates are the general name of the components/pattern. Each template my come with predefined modifiers.
 
