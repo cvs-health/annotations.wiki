@@ -12,7 +12,20 @@ Important Note: This kit is made specifically for iOS experiences, and it is not
 ## Resources
 [Follow CVS Health on the Figma Community](https://www.figma.com/@cvshealth)
 
-## Stamp formats
+## What's in the kit 
+
+### Types of annotations
+
+Included in this kit are annotation components for the following:
+
+* **Button** -  Major actions and features. 
+* **Heading** -  Help users navigate past sections of related content. 
+* **Title** -  Describes purpose of current view.
+* **VoiceOver Group** -  Identify VoiceOver Group targets and number them.
+* **Note** -  For any details that don’t fit into the other annotation categories.
+
+### Stamp formats
+
 Since the word “annotations” may refer to the individual components as well as the documentation itself, we use the word “stamp” to refer to the different types of components.
 
 **Pin Stamps** point to parts of a design that are above, below, left, or right. This can be set using the “Stamp position” component property.
@@ -34,17 +47,6 @@ Only use the Number property to attach Details to a Voiceover Group Stamp, or a 
 ### Anatomy
 
 Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
-
-### Types of annotations
-
-Included in this kit are annotation components for the following:
-
-* **Button** -  Major actions and features. 
-* **Heading** -  Help users navigate past sections of related content. 
-* **Title** -  Describes purpose of current view.
-* **VoiceOver Group** -  Identify VoiceOver Group targets and number them.
-* **Note** -  For any details that don’t fit into the other annotation categories.
-
 
 
 ## “Interactives” and “Informatives”
@@ -137,7 +139,7 @@ Any other types of annotations can be added using our freeform Note Stamp and De
 
 ## Adding Interactive details
 
-###Label
+### Label
 
 A succinct string of text that identifies the element.
 
@@ -150,7 +152,7 @@ A succinct string of text that identifies the element.
 * Label should not change
 * Use Value for dynamic content
 
-###Value
+### Value
 
 A string that contains the current value of the element.
 
