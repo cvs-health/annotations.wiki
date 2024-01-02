@@ -96,7 +96,7 @@ To try reduce the learning curve of annotating iOS views, we created templates f
 * Label
 * Value
 
-More in depth descriptions of these modifiers, see the “Adding Interactive details” and “Adding Informative details” sections. [ADD LINKS]
+More in depth descriptions of these modifiers, see the [Adding Interactive details](https://github.com/cvs-health/annotations/wiki/iOS-Accessibility-Annotation-Kit#adding-interactive-details) and [Adding Informative details](https://github.com/cvs-health/annotations/wiki/iOS-Accessibility-Annotation-Kit#adding-informative-details) sections.
 
 When there are no templates that fit your use case, use the “Other details” component which provides no defaults.
 
@@ -140,6 +140,8 @@ Any other types of annotations can be added using our freeform Note Stamp and De
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/36a290da-a33c-4a44-bd3d-96ea13ebdb15" alt='Screenshots from the Apple Pay app. On the left, a button to close an “Add to Wallet” sheet has a Note annotation specifying that the sheet should close when the control is activated. On the right is a view of the Wallet home screen that users would return to once the “Add to Wallet” sheet is closed. A Note annotation indicates that focus should return to the “add” control which originally opened the “Add to Wallet” sheet.' width="640">
 
+***
+
 ## Adding Interactive details
 
 ### Label
@@ -155,6 +157,7 @@ A succinct string of text that identifies the element.
 * Label should not change
 * Use Value for dynamic content
 
+***
 ### Value
 
 A string that contains the current value of the element.
@@ -167,6 +170,7 @@ A string that contains the current value of the element.
 * Should be directly tied to visible content
 * Use simple and expected values to convey state
 
+***
 ### Hint
 
 A succinct string that describes the result of the element’s action.
@@ -182,6 +186,7 @@ A succinct string that describes the result of the element’s action.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness® app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
 
+***
 ### Trait
 
 Traits convey the function or type of element to assistive technologies, which then decide how to present the element to users.
@@ -199,6 +204,7 @@ Traits convey the function or type of element to assistive technologies, which t
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/4df9d516-1c6c-4e69-b178-1aff5e55c484" alt='Screenshot from the iOS Settings app. It uses a custom button, a list row with a switch, a tappable list item, and a slider to adjust the brightness.' width="640">
 
+***
 ### Custom Actions
 **How Custom Actions impact assistive technology users:**
 * Voice Control users **perceive** and **operate** the control’s other interactions with Custom Actions.
@@ -211,6 +217,8 @@ Traits convey the function or type of element to assistive technologies, which t
 * Set the default action to something logical.
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/46d0fc8b-7a33-44a6-9529-8d7082f13b5c" alt='Screenshots from the Apple TV® app. There is a single VoiceOver Group for this control. The available actions form the content menu can still be activated by people using assistive technologies through the use of custom actions.' width="640">
+
+***
 
 ## Adding Informative details
 
@@ -229,6 +237,7 @@ Use Value for dynamic content
 
 <img src="https://github.com/cvs-health/annotations/assets/82847291/cf57fb7d-0382-49b4-ba1d-05bfb8bcd730" alt='Screenshot displaying details about the show For All Mankind, from the Apple TV app. A vertical list of information about the show’s release date, rating, and region of origin has been grouped so that each item is announced with VoiceOver together.' width="640">
 
+***
 ### Value
 
 A string that contains the current value of the element.
@@ -240,6 +249,8 @@ A string that contains the current value of the element.
 
 **Best practices:**
 * Value should be reserved for those important and dynamic details.
+
+***
 
 ## Making the kit your own
 
