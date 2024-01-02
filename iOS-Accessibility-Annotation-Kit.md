@@ -87,3 +87,38 @@ Value
 More in depth descriptions of these modifiers, see the “Adding Interactive details” and “Adding Informative details” sections.
 
 When there are no templates that fit your use case, use the “Other details” component which provides no defaults.
+
+## How to use the kit
+This kit can be used in different ways, but this sequence is what we have found to be most helpful and intuitive for creating annotations that keep different assistive technologies in mind.
+
+### Step 1: Add Structure annotations
+Identify major structural landmarks made up of a single element.
+* **Titles** function similar to an <h1> on the Web, placed near the navigation area at the top. Titles get announced when the user transitions to the view. This helps users understand where they are and what to expect from an experience.
+* **Headings** help users identify the purpose of sections, as well as navigate past sections of related content. Marking text as a Heading will add it to the VoiceOver Rotor to enable users to navigate between major sections. Not all views need a heading—it’s common to not have one. Note: iOS currently only supports one heading level, used similarly to a <h2> or <h3> on the Web. (The iOS accessibility API does allow for multiple heading levels, so this may change in the future.) 
+* **Buttons** are major actions and features, such as: “Add to cart.” Not all Tappable controls are buttons.
+
+![Screenshots from the iOS Settings app and the Apple Pay® app. On the left, the iOS Settings app has a view Title annotated for “Display & Brightness” as well as two headings for “Appearance” and “Brightness”. On the right, an Apple Pay view appears as a sheet in the bottom half of the screen with a Button Stamp annotation on its Close button.](https://github.com/cvs-health/annotations/assets/82847291/f88544ac-b30e-433f-83f0-2910fb142127)
+
+### Step 2: Add VoiceOver Group annotations
+**Identify groups of elements that should be a single VoiceOver Group target** and number them to match any associated annotation Details components (once they are added in Step 3). 
+
+**Best practices for grouping information:**
+* Pieces of information are related concretely. Example: A shopping cart item with its price.
+* Actions are related to a common subject. Example: A social media post with Like, Comment, and Share.
+* Images are related to nearby text.
+* There are many paragraphs without a heading between them.
+* Remember that the Voiceover Group Stamp number is not a position in the focus order, but to associate the Stamp with Details.
+
+![Screenshots from the same views of the iOS Settings and Apple Pay app above, with VoiceOver Group annotations added. On the left, the iOS Settings app’s Display & Brightness view has many list rows grouped together so that the controls, labels, and values are announced as one interactive item. On the right, an Apple Pay view has been annotated with VoiceOver Group stamps for “Pay in Full” and “Pay Later” controls. An option that is not available for this purchase is shown on multiple lines, grouped as one item. “4 interest-free payments” with the “For purchases of $75-$1000” below.](https://github.com/cvs-health/annotations/assets/82847291/a7740cc2-8e20-493c-85e6-9bdd4596a9da)
+
+### Step 3: Add Interactive and Informative Details
+We have provided a few different Details component templates to assist you. Not all components need annotation details.
+
+Only attach Details to a Voiceover Group Stamp. They should never be related to a Structure Stamp (Button, Heading, or Title)
+
+![Screenshot from the Apple Pay® app. Details have been added to the right of the design to provide the additional information an engineer needs to modify the group into an accessible and excellent experience.](https://github.com/cvs-health/annotations/assets/82847291/2c40cf69-7ef0-4ed0-b5a2-03f7f979107d)
+
+### Step 4: Other notes
+Any other types of annotations can be added using our freeform Note Stamp and Details. For example, using them to clarify where focus should land when closing a sheet.
+![Screenshots from the Apple Pay® app. On the left, a button to close an “Add to Wallet” sheet has a Note annotation specifying that the sheet should close when the control is activated. On the right is a view of the Wallet home screen that users would return to once the “Add to Wallet” sheet is closed. A Note annotation indicates that focus should return to the “add” control which originally opened the “Add to Wallet” sheet.](https://github.com/cvs-health/annotations/assets/82847291/36a290da-a33c-4a44-bd3d-96ea13ebdb15)
+
