@@ -7,10 +7,11 @@ In the future, we intend to add some learning materials for those who are new to
 Important Note: This kit is made specifically for iOS experiences, and it is not recommended for Android or Web platform designs. An Android OS Accessibility Annotation Kit is in development. For Web experiences, use our Web Accessibility Annotation Kit.
 
 ## Download the kit
-[Figma Community: iOS Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design
+* [Figma Community: iOS Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design
 
 ## Resources
-[Follow CVS Health on the Figma Community](https://www.figma.com/@cvshealth)
+* [Add link to release announcement]
+* [Follow CVS Health on the Figma Community](https://www.figma.com/@cvshealth)
 
 ## What's in the kit 
 
@@ -48,8 +49,7 @@ Only use the Number property to attach Details to a Voiceover Group Stamp, or a 
 
 Each annotation type has its own color, icon, text label, outline, and shadow. These signifiers help to identify and differentiate them from one another as well as the designs they overlay.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/c539ea9d-a39e-45c6-b27b-9b1e837bc9d5" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
-
+<img src="https://github.com/cvs-health/annotations/assets/83665577/3f480f29-652d-45cd-857d-9a9cb231f6ce" alt="Diagram of an annotation stamp showing a distinct icon, label, outline, shadow, number, and pin" width="640">
 
 
 ## “Interactives” and “Informatives”
