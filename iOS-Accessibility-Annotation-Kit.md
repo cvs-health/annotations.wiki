@@ -255,6 +255,8 @@ All text styles, color styles, and variables have an underscore prefix (e.g. “
 
 ### Customizing the kit
 
+[temporary placeholder]
+
 ***
 
 ## Changelog
