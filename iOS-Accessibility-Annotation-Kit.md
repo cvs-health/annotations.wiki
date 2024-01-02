@@ -1,4 +1,4 @@
-<img width="1021" alt="File cover" src="https://github.com/cvs-health/annotations/assets/82847291/74ff9acb-4961-4ab4-bb6f-91563cb07ea1">
+![Cover image of the CVS Health Web Accessibility Annotation Kit](https://github.com/cvs-health/annotations/assets/82847291/74ff9acb-4961-4ab4-bb6f-91563cb07ea1)
 
 **Accessibility annotations help capture design intent that cannot be conveyed through visual design alone.** This tool can help prevent many accessibility issues before your designs are built. However, like any tool, it can also create more issues when used improperly. It’s best used by those with prior knowledge designing accessible mobile apps on iOS.
 
