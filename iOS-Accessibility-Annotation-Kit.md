@@ -284,7 +284,7 @@ Unique vector icons are used for each type of annotation and are stored as compo
 
 Any updates will be immediately reflected anywhere this kit is used.  
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/70d23f02-6b16-4960-934e-6142c4b4790b" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/70d23f02-6b16-4960-934e-6142c4b4790b" alt width="640">
 
 ### Updating components safely
 
@@ -295,7 +295,7 @@ In other words, when you update a core Stamp or Detail component and publish tho
 
 To help prevent this, we’ve created a Visual Regression Testing (VRT) tool for every component in the kit.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/723fd1a5-cf85-48c5-b19f-7d0d7f5e0ee8" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/9d8537f9-70be-492a-9b35-6999aa6a2cf9" alt width="640">
 
 #### How to use Visual Regression Testing (VRT)
 When making changes to a component, it is highly recommended you use [Figma branching](https://www.figma.com/best-practices/branching-in-figma/). This gives you the ability to compare changes between the main file and the branch. 
