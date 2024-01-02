@@ -72,7 +72,7 @@ The following iOS accessibility modifiers are critical for people using assistiv
 
 To try reduce the learning curve of annotating iOS views, we created templates for Detail components. These consist of the common use cases in iOS, such as Card and Text Fields. These templates are the general name of the components/pattern. Each template my come with predefined modifiers.
 
-### Interactive templates:
+**Interactive templates:**
 * Adjustable
 * Button
 * Card
@@ -81,18 +81,18 @@ To try reduce the learning curve of annotating iOS views, we created templates f
 * Text Field
 * Other
 
-### Interactive modifiers:
+**Interactive modifiers:**
 * Label
 * Value
 * Hint
 * Trait
 * Custom Actions
 
-### Informative templates:
+**Informative templates:**
 * Image
 * Other
 
-### Informative modifiers:
+**Informative modifiers:**
 * Label
 * Value
 
