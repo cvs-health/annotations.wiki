@@ -73,28 +73,27 @@ The following iOS accessibility modifiers are critical for people using assistiv
 To try reduce the learning curve of annotating iOS views, we created templates for Detail components. These consist of the common use cases in iOS, such as Card and Text Fields. These templates are the general name of the components/pattern. Each template my come with predefined modifiers.
 
 **Interactive templates:**
-* Adjustable
-* Button
-* Card
-* Horizontal Scroll
-* Tappable
-* Text Field
-* Other
+> * Adjustable
+> * Card
+> * Horizontal Scroll
+> * Tappable
+> * Text Field
+> * Other
 
 **Interactive modifiers:**
-* Label
-* Value
-* Hint
-* Trait
-* Custom Actions
+> * Label
+> * Value
+> * Hint
+> * Trait
+> * Custom Actions
 
 **Informative templates:**
-* Image
-* Other
+> * Image
+> * Other
 
 **Informative modifiers:**
-* Label
-* Value
+> * Label
+> * Value
 
 More in depth descriptions of these modifiers, see the [Adding Interactive details](https://github.com/cvs-health/annotations/wiki/iOS-Accessibility-Annotation-Kit#adding-interactive-details) and [Adding Informative details](https://github.com/cvs-health/annotations/wiki/iOS-Accessibility-Annotation-Kit#adding-informative-details) sections.
 
