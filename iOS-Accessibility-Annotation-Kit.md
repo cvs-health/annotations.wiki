@@ -270,7 +270,7 @@ All text styles, color styles, and variables have an underscore prefix (e.g. “
 
 All the colors and text styles used in this kit are stored locally. You can access local styles for Text, Color, and the drop shadow Effect used for annotation stamps in the right sidebar when nothing is selected, or from the style picker. 
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/0b74768a-e633-4336-a94a-5722324d30b2" alt width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/0b74768a-e633-4336-a94a-5722324d30b2" alt width="640">
 
 After updating Text, Color, or Effect styles, your changes should be immediately reflected anywhere this kit is used. 
 
