@@ -184,7 +184,7 @@ A succinct string that describes the result of the element’s action.
 * Avoid modifying stock component’s built-in hints
 * Consider the user need when creating hints for custom components
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness® app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness® app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
 
 ***
 ### Trait
@@ -202,7 +202,7 @@ Traits convey the function or type of element to assistive technologies, which t
 * Not all components need a Trait. Some Details components have intentionally left it out, such as Tappable. 
 * Hints can also provide role information.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/4df9d516-1c6c-4e69-b178-1aff5e55c484" alt='Screenshot from the iOS Settings app. It uses a custom button, a list row with a switch, a tappable list item, and a slider to adjust the brightness.' width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/4df9d516-1c6c-4e69-b178-1aff5e55c484" alt='Screenshot from the iOS Settings app. It uses a custom button, a list row with a switch, a tappable list item, and a slider to adjust the brightness.' width="640">
 
 ***
 ### Custom Actions
@@ -216,7 +216,7 @@ Traits convey the function or type of element to assistive technologies, which t
 * A Custom Action Label for non-visible controls/gestures should be meaningful and concise.
 * Set the default action to something logical.
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/46d0fc8b-7a33-44a6-9529-8d7082f13b5c" alt='Screenshots from the Apple TV® app. There is a single VoiceOver Group for this control. The available actions form the content menu can still be activated by people using assistive technologies through the use of custom actions.' width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/46d0fc8b-7a33-44a6-9529-8d7082f13b5c" alt='Screenshots from the Apple TV® app. There is a single VoiceOver Group for this control. The available actions form the content menu can still be activated by people using assistive technologies through the use of custom actions.' width="640">
 
 ***
 
@@ -235,7 +235,7 @@ Label should match the visible label
 Label should not change
 Use Value for dynamic content
 
-<img src="https://github.com/cvs-health/annotations/assets/82847291/cf57fb7d-0382-49b4-ba1d-05bfb8bcd730" alt='Screenshot displaying details about the show For All Mankind, from the Apple TV app. A vertical list of information about the show’s release date, rating, and region of origin has been grouped so that each item is announced with VoiceOver together.' width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/cf57fb7d-0382-49b4-ba1d-05bfb8bcd730" alt='Screenshot displaying details about the show For All Mankind, from the Apple TV app. A vertical list of information about the show’s release date, rating, and region of origin has been grouped so that each item is announced with VoiceOver together.' width="640">
 
 ***
 ### Value
