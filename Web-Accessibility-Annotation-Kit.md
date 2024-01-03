@@ -152,7 +152,7 @@ When making changes to a component, it is highly recommended you use [Figma bran
 The VRTs provide an opportunity for a human review to check that the update will not break an instance already consumed by a team. If the reflection of the VRT is not what you want consumers to receive, you are able to make corrective changes before publishing that update.
 
 **In each VRT:**
-* All number proper* ties in VRTs are set to `333`.
+* All number properties in VRTs are set to `333`.
 * All text properties in VRTs are set to `override override...`
 * All boolean properties in VRTs are toggled (not the default value).
 * All Pin, Lasso and Detail components have been resized.
