@@ -184,7 +184,7 @@ A succinct string that describes the result of the element’s action.
 * Avoid modifying stock component’s built-in hints
 * Consider the user need when creating hints for custom components
 
-<img src="https://github.com/cvs-health/annotations/assets/83665577/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness® app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
+<img src="https://github.com/cvs-health/annotations/assets/83665577/6b0e204b-f7dd-4533-9907-7d252ea91fc4" alt='Screenshot of a summary of an outdoor walk activity from the Apple Fitness℠ app. It has been annotated so that the history log is a single VoiceOver group, that can be activated by someone using Voice Control by saying “Outdoor Walk”.' width="640">
 
 ***
 ### Trait
@@ -333,7 +333,7 @@ Special thanks to [Marc Solomon](https://www.linkedin.com/in/marcssolomon) and [
 
 ***
 
-_Apple Pay®, Apple Fitness®, and Apple TV® are trademarks of Apple Inc. The iOS Accessibility Annotation Kit is an independent publication and has not been authorized, endorsed, or sponsored by Apple Inc._
+_Apple Pay®, Apple Fitness℠, and Apple TV® are trademarks of Apple Inc. The iOS Accessibility Annotation Kit is an independent publication and has not been authorized, endorsed, or sponsored by Apple Inc._
 
 ***
 [Go back to top of page](#start-of-content)
