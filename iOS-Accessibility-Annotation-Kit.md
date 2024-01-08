@@ -333,7 +333,7 @@ Special thanks to [Marc Solomon](https://www.linkedin.com/in/marcssolomon) and [
 
 ***
 
-_Apple Pay®, Apple Fitness℠, and Apple TV® are trademarks of Apple Inc. The iOS Accessibility Annotation Kit is an independent publication and has not been authorized, endorsed, or sponsored by Apple Inc._
+_Apple Pay®, Apple Fitness+℠, and Apple TV® are trademarks and/or service marks of Apple Inc. IOS is a trademark of Cisco Systems, Inc. The Accessibility Annotation Kit for iOS is an independent publication and has not been authorized, endorsed, or sponsored by Apple Inc._
 
 ***
 [Go back to top of page](#start-of-content)
