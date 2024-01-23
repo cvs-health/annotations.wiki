@@ -6,4 +6,6 @@
 
 # iOS Kit Release Notes
 
-_Coming soon._
+## Version 2.4.0 - 1/23/2024
+
+- Initial public release
