@@ -1,5 +1,4 @@
-![Cover image of the CVS Health iOS Accessibility Annotation Kit](https://github.com/cvs-health/annotations/assets/83665577/61f538fe-2590-443e-95af-8c32e630d4ac)
-
+![Cover image of the CVS Health iOS Accessibility Annotation Kit](https://github.com/cvs-health/annotations/assets/82847291/7e7b41d9-6281-443d-906b-d20301a689fc)
 
 **Accessibility annotations help capture design intent that cannot be conveyed through visual design alone.** This tool can help prevent many accessibility issues before your designs are built. However, like any tool, it can also create more issues when used improperly. It’s best used by those with prior knowledge designing accessible mobile apps on iOS.
 
