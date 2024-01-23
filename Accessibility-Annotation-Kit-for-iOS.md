@@ -8,10 +8,10 @@ In the future, we intend to add some learning materials for those who are new to
 Important Note: This kit is made specifically for iOS experiences, and it is not recommended for Android or Web platform designs. An Android OS Accessibility Annotation Kit is in development. For Web experiences, use our Web Accessibility Annotation Kit.
 
 ## Download the kit
-* [Figma Community: iOS Accessibility Annotation Kit](https://www.figma.com/@cvshealth) by CVS Health® Inclusive Design
+* [Figma Community: Accessibility Annotation Kit iOS](https://www.figma.com/community/file/1331647574396908226/accessibility-annotation-kit-for-ios) by CVS Health® Inclusive Design
 
 ## Resources
-* [Add link to release announcement]
+* [Introducing the Accessibility Annotations Kit for iOS on the CVS Tech Blog](https://medium.com/cvs-health-tech-blog/introducing-the-accessibility-annotations-kit-for-ios-from-cvs-health-inclusive-design-19be1bf2fcc5)
 * [Follow CVS Health on the Figma Community](https://www.figma.com/@cvshealth)
 
 ## What's in the kit 
@@ -319,7 +319,7 @@ When comparing changes during a branch review, if these overrides have been unex
 
 
 ## Roadmap
-* [View Web kit roadmap - UPDATE THIS](https://github.com/cvs-health/annotations/discussions/2)
+* [View roadmap for iOS kit](https://github.com/cvs-health/annotations/discussions/4)
 
 
 ## Credits
