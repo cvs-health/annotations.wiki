@@ -326,9 +326,8 @@ This kit is brought to you by the CVS Health® Inclusive Design team.
 * [Kevin Oliveira](https://linkedin.com/in/kevin-s-oliveira), Sr. Accessibility Designer
 * [Daniel Henderson-Ede](https://linkedin.com/in/danhendersonede), Sr. Accessibility Designer
 * [Jan Maarten](https://linkedin.com/in/jmaarten), Sr. Accessibility Designer
-* [Julian Kittelson-Aldred](https://www.linkedin.com/in/julianmka), Sr. Accessibility Designer
 
-Special thanks to [Marc Solomon](https://www.linkedin.com/in/marcssolomon) and [Chris McMeeking](https://www.linkedin.com/li/ciaiguy) for their invaluable feedback.
+Special thanks to [Julian Kittelson-Aldred](https://www.linkedin.com/in/julianmka) and [Marc Solomon](https://www.linkedin.com/in/marcssolomon) and  for their invaluable feedback.
 
 ***
 
